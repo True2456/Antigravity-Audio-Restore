@@ -83,10 +83,10 @@ class RestorationEngine:
             return None
 
 # --- FRONTEND APP ---
-class AntigravityApp(ctk.CTk):
+class DubRestoreApp(ctk.CTk):
     def __init__(self):
         super().__init__()
-        self.title("Antigravity AI Audio Restore")
+        self.title("DubRestore AI")
         self.geometry("700x550")
         ctk.set_appearance_mode("dark")
         
@@ -94,7 +94,7 @@ class AntigravityApp(ctk.CTk):
         self.grid_columnconfigure(0, weight=1)
         
         # Header
-        self.label = ctk.CTkLabel(self, text="SONIFY AI | AUDIO RESTORATION", font=("Inter", 24, "bold"), text_color="#A855F7")
+        self.label = ctk.CTkLabel(self, text="DUBRESTORE AI | AUDIO RESTORATION", font=("Inter", 24, "bold"), text_color="#A855F7")
         self.label.grid(row=0, column=0, padx=20, pady=30)
 
         # File Selection
@@ -164,5 +164,5 @@ class AntigravityApp(ctk.CTk):
         self.restore_btn.configure(state="normal")
 
 if __name__ == "__main__":
-    app = AntigravityApp()
+    app = DubRestoreApp()
     app.mainloop()

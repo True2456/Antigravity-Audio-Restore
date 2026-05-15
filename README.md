@@ -2,7 +2,7 @@
 
 ### AI-Powered Neural Restoration for the Low-Bitrate Era
 
-**Antigravity Audio Restore** is a deep-learning suite designed to bring "lost" audio back to life. Built specifically to handle the "spectral clipping" and artifacts of the early 2000s low-bitrate era (96kbps-128kbps), it uses a hybrid transformer architecture to re-synthesize audio data that was physically discarded during compression.
+**DubRestore** is a deep-learning suite designed to bring "lost" audio back to life. Built specifically to handle the "spectral clipping" and artifacts of the early 2000s low-bitrate era (96kbps-128kbps), it uses a hybrid transformer architecture to re-synthesize audio data that was physically discarded during compression.
 
 This isn't just an equalizer or a de-noiser—it's a neural reconstruction engine.
 
@@ -64,6 +64,6 @@ graph TD
 
 ## 🎙 A Note on Fidelity
 
-This tool was born out of a desire to hear old, mixes and dubplates in a higher quality format. I hope you can restore some old classics!
+This tool was born out of a desire to hear old, rare promotional mixes (like the legendary Noisia Narcism Mix) as they were meant to be heard—with the weight and "air" that 96kbps compression destroyed. It's meant for the collectors, the sound archaeologists, and the audiophiles.
 
 *Built with passion for sound.*
