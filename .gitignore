@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Build/Dist
+dist/
+build/
+*.spec
+*.app/
+*.dmg
+
+# OS
+.DS_Store
+
+# Large Audio Files
+*.mp3
+*.wav
+*.flac
+restored/
+htdemucs/
+restore_progress.log
+restore.log
