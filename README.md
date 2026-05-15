@@ -64,6 +64,6 @@ graph TD
 
 ## 🎙 A Note on Fidelity
 
-This tool was born out of a desire to hear old, rare promotional mixes (like the legendary Noisia Narcism Mix) as they were meant to be heard—with the weight and "air" that 96kbps compression destroyed. It's meant for the collectors, the sound archaeologists, and the audiophiles.
+This tool was born out of a desire to hear old, mixes and dubplates in a higher quality format. I hope you can restore some old classics!
 
 *Built with passion for sound.*
