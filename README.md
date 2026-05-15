@@ -1,4 +1,4 @@
-# Antigravity Audio Restore 🎧
+# DubRestore 🎧
 
 ### AI-Powered Neural Restoration for the Low-Bitrate Era
 
